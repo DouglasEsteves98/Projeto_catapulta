@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Ignorar ambiente virtual (se você criou um na sua máquina)
+# Ignorar ambiente virtual 
 venv/
 .venv/
 env/
