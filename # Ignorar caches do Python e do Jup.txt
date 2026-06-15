@@ -1,0 +1,12 @@
+# Ignorar caches do Python e do Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignorar ambiente virtual (se você criou um na sua máquina)
+venv/
+.venv/
+env/
+
+# Ignorar arquivos do próprio VS Code
+.vscode/
